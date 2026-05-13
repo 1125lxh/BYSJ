@@ -1,0 +1,10 @@
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pyspark==3.3.0
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple findspark==2.0.1
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pandas==1.5.3
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple numpy==1.24.3
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple scikit-learn==1.2.2
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple joblib==1.2.0
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple jieba==0.42.1
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple matplotlib==3.7.1
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple seaborn==0.12.2
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple shap==0.42.1
